@@ -14,7 +14,7 @@ from xgboost import XGBRegressor
 from sklearn.linear_model import LinearRegression
 from sklearn.feature_selection import RFE
 
-athletes_df = pd.read_csv(DATA_DIR / "summerOly_athletes.csv")
+athletes_df = pd.read_csv(DATA_DIR / ("summerOly_athletes.csv" if (DATA_DIR / "summerOly_athletes.csv").exists() else "summerOly_athletes.csv.gz"))
 hosts_df = pd.read_csv(DATA_DIR / "summerOly_hosts.csv")
 medals_df = pd.read_csv(DATA_DIR / "summerOly_medal_counts.csv")
 programs_df = pd.read_csv(DATA_DIR / "summerOly_programs.csv", encoding='ISO-8859-1')

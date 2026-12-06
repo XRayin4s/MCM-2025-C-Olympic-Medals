@@ -49,6 +49,9 @@ Windows 使用 `.venv/Scripts/python.exe` 替代 `.venv/bin/python`。依赖记�
 
 ## 数据来源与归属
 
+为方便网页上传，运动员表以 `summerOly_athletes.csv.gz` 无损压缩保存；Notebook 和脚本可直接读取。解压后的内容与官方 CSV 完全一致。本地原始 CSV 保留。需要未压缩五表时，运行 `.venv/bin/python scripts/download_data.py`。
+
+
 数据来自 [COMAP 2025 官方赛题页面](https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/problems/)及其 [C 题数据包](https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/2025_Problem_C_Data.zip)。可运行 `scripts/download_data.py` 重新下载；来源与哈希见 `data/official/source.json`。
 
 比赛成果为团队合作完成，不表示所有内容由账号持有人独立完成。官方数据与赛题的权利归原权利人所有。第三方参考论文未纳入公开文件。

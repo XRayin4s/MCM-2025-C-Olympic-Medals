@@ -1,0 +1,26 @@
+{
+  "source_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/problems/2025_Problem_C_Data.zip",
+  "archive_sha256": "7aa96d640cc7f47ffc9bd5ba30631498949d63aec4942b7642d49b33af176a99",
+  "files": {
+    "data_dictionary.csv": {
+      "bytes": 3736,
+      "sha256": "0373a24a1a080151a00c307aee28f4d2b4bf0520b285cac45d3cf0deedac8497"
+    },
+    "summerOly_athletes.csv": {
+      "bytes": 23809049,
+      "sha256": "71ef8f0708489bee65549644d878050c3898582df767a698918a99396c671e43"
+    },
+    "summerOly_hosts.csv": {
+      "bytes": 1187,
+      "sha256": "72a964ce4ae9004852c37e0e434b21d62fdcabf2569cd90d9742df4f1e68dc46"
+    },
+    "summerOly_medal_counts.csv": {
+      "bytes": 38303,
+      "sha256": "84ac7c96c36f3fb50e440768091c59a35acbbccf65edc9aebbd2e7531cb76999"
+    },
+    "summerOly_programs.csv": {
+      "bytes": 7539,
+      "sha256": "510b55ddc444d473ebb261da1a92b5ef5b2c145efbeadba0d92cc48f5d08a687"
+    }
+  }
+}

@@ -17,9 +17,9 @@ FEATURES = ['Year', 'Gold_lag1', 'Total_lag1', 'Gold_mean3', 'Total_mean3']
 
 
 def load_data():
-    return {p.stem: pd.read_csv(p, encoding='latin1' if p.name in
+    return {p.name.removesuffix('.gz').removesuffix('.csv'): pd.read_csv(p, encoding='latin1' if p.name in
             {'summerOly_programs.csv', 'data_dictionary.csv'} else 'utf-8-sig')
-            for p in DATA.glob('*.csv')}
+            for p in [*DATA.glob('*.csv'), *[q for q in DATA.glob('*.csv.gz') if not q.with_suffix('').exists()]]}
 
 
 def models(trees=200):
